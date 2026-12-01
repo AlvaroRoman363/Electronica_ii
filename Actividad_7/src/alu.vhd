@@ -5,7 +5,7 @@ use ieee.math_real.all;
 
 entity alu is
     generic (
-        N : natural := 32  -- Ancho parametrizable (32 bits para prueba, 4 bits para la calculadora)
+        N : natural := 4  -- Ancho parametrizable (32 bits para prueba, 4 bits para la calculadora)
     );
     port (
         a      : in  std_logic_vector(N-1 downto 0);
